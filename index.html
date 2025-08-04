@@ -1,42 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Library Management System</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>📚 Library Management System</h1>
 
     <div class="form-container">
-        <h2>Add Book</h2>
-        <input type="text" id="title" placeholder="Book Title">
-        <input type="text" id="author" placeholder="Author">
-        <input type="text" id="isbn" placeholder="ISBN">
-        <button onclick="addBook()">Add Book</button>
+      <h2>Add Book</h2>
+      <input type="text" id="title" placeholder="Book Title" />
+      <input type="text" id="author" placeholder="Author" />
+      <input type="text" id="isbn" placeholder="ISBN or Book Serial No." />
+      <button onclick="addBook()">Add Book</button>
     </div>
 
     <div class="search-container">
-        <h2>Search Book</h2>
-        <input type="text" id="search" placeholder="Search by title or author" onkeyup="searchBook()">
+      <h2>Search Book</h2>
+      <input
+        type="text"
+        id="search"
+        placeholder="Search by title or author"
+        onkeyup="searchBook()"
+      />
     </div>
 
     <div class="table-container">
-        <h2>Book List</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Title</th>
-                    <th>Author</th>
-                    <th>ISBN</th>
-                    <th>Action</th>
-                </tr>
-            </thead>
-            <tbody id="bookList"></tbody>
-        </table>
+      <h2>Book List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>ISBN | Book Serial No.</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="bookList"></tbody>
+      </table>
     </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
